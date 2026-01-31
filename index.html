@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TODO LIST BY KORY</title>
+<script defer src="main.js"></script></head>
+<body>
+    <h1 id="app-title">TODO LIST BY KORY</h1>
+    <button id="new-project" type="button">New project</button>
+    <div class="classification">
+        <div class="case1 cases">
+            <p>Urgent (1 week or less) & Priority</p>
+            <div class="case1-list case-lists">
+                                               
+            </div>
+        </div>
+        <div class="case2 cases">
+            <p>Not-ugent but priority</p>
+            <div class="case2-list case-lists">
+    
+            </div>
+        </div>
+        <div class="case3 cases">
+            <p>Urgent (1 week or less) but not-priority</p>
+            <div class="case3-list case-lists">
+                
+            </div>
+        </div>
+        <div class="case4 cases">
+            <p>Not-urgent & not-priority</p>
+            <div class="case4-list case-lists">
+                
+            </div>
+        </div>
+        <div class="finished cases">
+            <p>Finished projects</p>
+            <div class="finished-list case-lists">
+                
+            </div>
+        </div>
+    </div>
+    <dialog>
+        <form>
+            <button type="button" class="close-dialog">X</button>
+            <p class="dialog-title">Project</p>
+            <div class="newproject-title">
+                <input type="text" id="title" maxlength="50" placeholder="Title* (max: 50 characters)" name="title" required>
+            </div>
+            <div class="project-duedate">
+                <label for="date">Due Date*</label>
+                <input type="date" id="date" name="date" required>
+            </div>
+            <div class="project-priority"> 
+                <label for="priority">It's a priority</label>
+                <input type="checkbox" id="priority" name="priority">
+            </div>
+            <div class="project-description">
+                <label for="description">Description</label>
+                <textarea id="description" maxlength="300" placeholder="Description* (max 300 characters)" name="description" required></textarea>
+            </div>
+            <div class="project-tasks">
+                <p>Tasks (at least one)*</p>
+                <div id="task-list">
+                    <!--première taskDiv créée via la fonction clearTasksUI avec innerHTML dans display.js-->
+                </div>
+                <button type="button" id="new-task-btn">+ task</button>
+            </div>
+            <button type="button" id="save-project" autofocus>Save Project</button>
+            <button type="button" id="delete-project"> Delete Project</button>
+        </form>
+    </dialog>
+</body>
+</html>
